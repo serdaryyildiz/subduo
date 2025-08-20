@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Saira+Stencil+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Saira+Stencil+One&display=swap');
+
+
+@import "tailwindcss";
+
+/* 🌑 Dark varsayılan */
+:root {
+  --bg: 218 21% 6%;        /* #0B0C0F */
+  --surface: 220 22% 9%;   /* #121419 */
+  --surface-muted: 216 18% 12%; /* #1A1E24 */
+  --text: 210 20% 96%;     /* #F4F6F8 */
+  --text-muted: 213 12% 70%; /* #C6CBD2 */
+  --border: 214 14% 19%;   /* #2A2F37 */
+  --navbar: 220 19% 9%;    /* #0F1115 */
+  --primary: 352 77% 49%;  /* #E01E37 */
+  --accent: 0 100% 61%;    /* #FF3B3B */
+  --ring: 352 77% 49%;     /* #E01E37 */
+  --success: 149 63% 47%;  /* #2FBF71 */
+  --warning: 37 91% 55%;   /* #F5A524 */
+  --error: 352 77% 49%;    /* #E01E37 */
+}
+
+/* 🌕 Light tema */
+:root[data-theme="light"] {
+  --bg: 210 10% 97%;        /* #F7F7F8 */
+  --surface: 0 0% 100%;     /* #FFFFFF */
+  --surface-muted: 220 11% 95%; /* #F1F2F4 */
+  --text: 220 22% 6%;       /* #0B0C0F */
+  --text-muted: 220 8% 26%; /* #3D4148 */
+  --border: 220 16% 88%;    /* #E2E5EA */
+  --navbar: 0 0% 100%;      /* #FFFFFF */
+  --primary: 352 84% 45%;   /* #D0142B */
+  --accent: 0 100% 61%;     /* #FF3B3B */
+  --ring: 352 84% 45%;      /* #D0142B */
+  --success: 149 69% 37%;   /* #1E9E5F */
+  --warning: 40 86% 42%;    /* #C68410 */
+  --error: 352 84% 45%;     /* #D0142B */
+}
+
+/* 🎨 Tailwind v4 tema tokenları */
+@theme {
+  --font-bungee: "Bungee", sans-serif;
+  --font-saira-stencil-one: "Saira Stencil One", sans-serif;
+  --font-edu-nsw-act-cursive: "Edu NSW ACT Cursive", cursive;
+
+
+
+  --color-bg: hsl(var(--bg));
+  --color-surface: hsl(var(--surface));
+  --color-surface-muted: hsl(var(--surface-muted));
+  --color-text: hsl(var(--text));
+  --color-text-muted: hsl(var(--text-muted));
+  --color-border: hsl(var(--border));
+  --color-navbar: hsl(var(--navbar));
+  --color-primary: hsl(var(--primary));
+  --color-accent: hsl(var(--accent));
+  --color-ring: hsl(var(--ring));
+  --color-success: hsl(var(--success));
+  --color-warning: hsl(var(--warning));
+  --color-error: hsl(var(--error));
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: hsl(var(--bg));
+  color: hsl(var(--text));
+}
